@@ -9,7 +9,7 @@ class xArm7_VR_TeleopConfig(TeleoperatorConfig):
     # Port to connect to the arm
     port_left: str= "5003"
     port_right: str= "5002"
-    local_host: str = "127.0.0.1"
+    local_host: str = "0.0.0.0"
 
     robot_right = "10.2.134.152"
     robot_left = "10.2.134.151"
